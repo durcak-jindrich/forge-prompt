@@ -1,0 +1,19 @@
+[project]
+name = "prompt-forge-backend"
+version = "0.1.0"
+description = "Backend for the Prompt Forge application."
+authors = [{ name = "Gemini", email = "gemini@google.com" }]
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "GitPython>=3.1.43",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.9"
+]
+
+[tool.uv]
+seed = true
+dev-dependencies = [
+    "pytest>=8.2.0",
+    "httpx>=0.27.0"
+]
